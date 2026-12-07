@@ -1,6 +1,6 @@
 export const MS_PER_DAY = 24 * 60 * 60 * 1000;
 export const GREGORIAN_EPOCH = Date.UTC(1, 0, 1);
-export const HEBREW_EPOCH = -2067381;
+export const HEBREW_EPOCH = -2067388;
 
 export const MONTH_SEQUENCE_COMMON = [
   "tishrei",
